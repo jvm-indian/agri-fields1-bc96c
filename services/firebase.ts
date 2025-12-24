@@ -4,7 +4,7 @@ import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyATNgrs_n2nbsvNW5FP50E0rZdhVUyioXs",
+  apiKey: "AIzaSyAvFnW0rdDJhHshoRdnPgXofrd436lq74Q",
   authDomain: "agriculture-9176a.firebaseapp.com",
   projectId: "agriculture-9176a",
   storageBucket: "agriculture-9176a.firebasestorage.app",
